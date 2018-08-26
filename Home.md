@@ -1,1 +1,1 @@
-[Steps to Getting a Client ID](get-client-id)
+[Steps to Getting a Client ID](Steps-to-Getting-a-Client-ID)
